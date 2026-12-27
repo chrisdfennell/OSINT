@@ -1,5 +1,7 @@
 # OSINT Hub
 
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/OSINT.svg)](https://github.com/chrisdfennell/OSINT)
+
 A self-hosted, map-centric intelligence dashboard that pulls live open data —
 aircraft, ships, earthquakes, fires, weather radar, lightning, satellites,
 geopolitical events, news — and overlays all of it on a single Leaflet map.
